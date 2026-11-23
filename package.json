@@ -1,0 +1,1 @@
+{"description":"Xray VLESS+WS node. Paketo entrypoint for Eurobase (launcher.js + committed xray binary); the Docker flow still uses Dockerfile + entrypoint.sh.","main":"launcher.js","name":"render-xray-node","private":true,"scripts":{"start":"node launcher.js"},"version":"1.0.0"}
